@@ -1,0 +1,135 @@
+/* 타이포그래피 토큰 — Figma에서 추출
+ * 출처: NHN 실습 디자인시스템 (Copy) / node 146:10144 "Tokens" → "Typography Guide"
+ * 추출: get_variable_defs + get_design_context (10 levels, Pretendard)
+ *
+ * 타이포는 size/lineHeight/weight/family가 함께 움직이는 합성 토큰이므로
+ * CSS 변수 하나로 표현할 수 없다. 그래서 @utility 클래스로 생성한다.
+ * 개별 값을 따로 쓰는 것을 막고 레벨 단위로만 쓰게 하려는 의도이기도 하다.
+ *
+ * 사용: <p className="typography-body-base">
+ */
+
+@theme {
+  --font-pretendard: 'Pretendard Variable', Pretendard, ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Primitives — 합성 토큰의 재료.
+ * @theme가 아닌 :root에 두어 text-size-34 같은 무의미한 유틸이 생기지 않게 한다. */
+:root {
+  --typo-size-12: 12px;
+  --typo-size-13: 13px;
+  --typo-size-14: 14px;
+  --typo-size-15: 15px;
+  --typo-size-16: 16px;
+  --typo-size-18: 18px;
+  --typo-size-19: 19px;
+  --typo-size-20: 20px;
+  --typo-size-22: 22px;
+  --typo-size-34: 34px;
+
+  --typo-line-height-18: 18px;
+  --typo-line-height-20: 20px;
+  --typo-line-height-22: 22px;
+  --typo-line-height-28: 28px;
+  --typo-line-height-34: 34px;
+  --typo-line-height-44: 44px;
+  --typo-line-height-50: 50px;
+
+  --typo-weight-400: 400;
+  --typo-weight-500: 500;
+  --typo-weight-700: 700;
+}
+
+/* ============================================================
+ * Semantics — 10 levels. 전부 위 Primitive를 참조한다.
+ * ============================================================ */
+
+/* 34px · Bold · 50px — 서비스·페이지 메인 타이틀 */
+@utility typography-display {
+  font-family: var(--font-pretendard);
+  font-size: var(--typo-size-34);
+  line-height: var(--typo-line-height-50);
+  font-weight: var(--typo-weight-700);
+  letter-spacing: 0;
+}
+
+/* 22px · Regular · 34px — 섹션 대표 설명 / 서브타이틀 */
+@utility typography-heading-1 {
+  font-family: var(--font-pretendard);
+  font-size: var(--typo-size-22);
+  line-height: var(--typo-line-height-34);
+  font-weight: var(--typo-weight-400);
+  letter-spacing: 0;
+}
+
+/* 20px · Regular · 28px — 섹션 헤딩 */
+@utility typography-heading-2 {
+  font-family: var(--font-pretendard);
+  font-size: var(--typo-size-20);
+  line-height: var(--typo-line-height-28);
+  font-weight: var(--typo-weight-400);
+  letter-spacing: 0;
+}
+
+/* 19px · Bold · 34px — 모달·다이얼로그 타이틀 */
+@utility typography-heading-3 {
+  font-family: var(--font-pretendard);
+  font-size: var(--typo-size-19);
+  line-height: var(--typo-line-height-34);
+  font-weight: var(--typo-weight-700);
+  letter-spacing: 0;
+}
+
+/* 18px · Regular · 44px — 스텝 인디케이터·특수 강조 */
+@utility typography-heading-4 {
+  font-family: var(--font-pretendard);
+  font-size: var(--typo-size-18);
+  line-height: var(--typo-line-height-44);
+  font-weight: var(--typo-weight-400);
+  letter-spacing: 0;
+}
+
+/* 16px · Medium · 20px — 두드러진 레이블 */
+@utility typography-body-large {
+  font-family: var(--font-pretendard);
+  font-size: var(--typo-size-16);
+  line-height: var(--typo-line-height-20);
+  font-weight: var(--typo-weight-500);
+  letter-spacing: 0;
+}
+
+/* 15px · Medium · 22px — 내비게이션·버튼·폼 레이블 */
+@utility typography-body-base {
+  font-family: var(--font-pretendard);
+  font-size: var(--typo-size-15);
+  line-height: var(--typo-line-height-22);
+  font-weight: var(--typo-weight-500);
+  letter-spacing: 0;
+}
+
+/* 14px · Regular · 20px — 본문·목록 아이템 */
+@utility typography-body-small {
+  font-family: var(--font-pretendard);
+  font-size: var(--typo-size-14);
+  line-height: var(--typo-line-height-20);
+  font-weight: var(--typo-weight-400);
+  letter-spacing: 0;
+}
+
+/* 13px · Regular · 20px — 기본 UI 텍스트 (최다 사용) */
+@utility typography-caption-base {
+  font-family: var(--font-pretendard);
+  font-size: var(--typo-size-13);
+  line-height: var(--typo-line-height-20);
+  font-weight: var(--typo-weight-400);
+  letter-spacing: 0;
+}
+
+/* 12px · Regular · 18px — 푸터·저작권·메타 정보 */
+@utility typography-caption-small {
+  font-family: var(--font-pretendard);
+  font-size: var(--typo-size-12);
+  line-height: var(--typo-line-height-18);
+  font-weight: var(--typo-weight-400);
+  letter-spacing: 0;
+}

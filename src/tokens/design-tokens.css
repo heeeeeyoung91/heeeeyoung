@@ -1,0 +1,81 @@
+/* 디자인 토큰 SSOT (Single Source of Truth)
+ *
+ * 이 파일은 raw 값(hex/rgb/px)이 허용되는 유일한 파일군에 속한다.
+ * 그 외 src/ 전체에서 raw 값 사용은 hook이 차단한다.
+ *
+ * 네이밍 규칙: 의미 기반만 사용한다. --color-slate-900 같은 팔레트 이름 금지.
+ * 자세한 규칙은 ./README.md 참조.
+ */
+
+@theme {
+  /* ---------------- color ---------------- */
+  /* 배경 */
+  --color-surface: oklch(1 0 0);
+  --color-surface-subtle: oklch(0.977 0.002 250);
+  --color-surface-subtle-hover: oklch(0.945 0.004 250);
+  --color-surface-inverse: oklch(0.21 0.02 250);
+
+  /* 전경(텍스트/아이콘) */
+  --color-fg: oklch(0.21 0.02 250);
+  --color-fg-muted: oklch(0.55 0.015 250);
+  --color-fg-inverse: oklch(0.99 0 0);
+
+  /* 경계 */
+  --color-border: oklch(0.92 0.004 250);
+  --color-border-strong: oklch(0.85 0.006 250);
+
+  /* 강조(주요 액션) */
+  --color-accent: oklch(0.21 0.02 250);
+  --color-accent-hover: oklch(0.32 0.02 250);
+  --color-accent-fg: oklch(0.99 0 0);
+
+  /* 위험(파괴적 액션) */
+  --color-danger: oklch(0.58 0.2 25);
+  --color-danger-hover: oklch(0.51 0.2 25);
+  --color-danger-fg: oklch(0.99 0 0);
+
+  /* ---------------- spacing ---------------- */
+  --spacing-3xs: 0.125rem;
+  --spacing-2xs: 0.25rem;
+  --spacing-xs: 0.375rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  --spacing-3xl: 4rem;
+
+  /* ---------------- radius ---------------- */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-full: 9999px;
+
+  /* ---------------- typography ---------------- */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.25rem;
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* ---------------- shadow ---------------- */
+  --shadow-sm: 0 1px 2px 0 oklch(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px oklch(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px oklch(0 0 0 / 0.1);
+
+  /* ---------------- breakpoint ---------------- */
+  --breakpoint-sm: 40rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 80rem;
+}

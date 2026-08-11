@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(cd *)",
+      "Bash(npm pkg *)",
+      "Bash(npm install *)",
+      "Bash(npm approve-scripts *)",
+      "Bash(npm run *)",
+      "Bash(npx storybook@^8 init --yes --no-dev)",
+      "Bash(npm view *)",
+      "Bash(grep -E \"^8\\\\.[0-9.]+$\")",
+      "Bash(node -e \"import\\('eslint-plugin-storybook'\\).then\\(m=>console.log\\(Object.keys\\(m.default.configs\\)\\)\\)\")",
+      "Bash(node *)",
+      "Bash(npm ls *)",
+      "Bash(npx storybook *)",
+      "Bash(curl -s -o /dev/null -w \"manager: %{http_code}\\\\n\" http://localhost:6007/)",
+      "Bash(curl -s -o /dev/null -w \"index.json: %{http_code}\\\\n\" http://localhost:6007/index.json)",
+      "Bash(git add *)"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+/* 스페이싱 토큰 — Figma에서 추출
+ * 출처: NHN 실습 디자인시스템 (Copy) / node 146:10144 "Tokens" → "Spacing Guide"
+ * 추출: get_variable_defs (Spacing collection, 18 scale tokens)
+ *
+ * Figma 경로 scale/N → --spacing-scale-N (유틸: p-scale-N, gap-scale-N ...)
+ *
+ * 'scale-' 접두사를 유지하는 이유: --spacing-4 로 두면 Tailwind 기본 p-4(1rem)를
+ * 4px로 덮어써 의미가 조용히 바뀌고, hook은 p-4를 '기본 숫자 스케일'로 차단한다.
+ * p-scale-4 는 차단되지 않으면서 Figma 변수와 1:1로 추적된다.
+ */
+
+@theme {
+  --spacing-scale-1: 1px;
+  --spacing-scale-2: 2px;
+  --spacing-scale-4: 4px;
+  --spacing-scale-5: 5px;
+  --spacing-scale-6: 6px;
+  --spacing-scale-8: 8px;
+  --spacing-scale-10: 10px;
+  --spacing-scale-11: 11px;
+  --spacing-scale-12: 12px;
+  --spacing-scale-13: 13px;
+  --spacing-scale-15: 15px;
+  --spacing-scale-16: 16px;
+  --spacing-scale-20: 20px;
+  --spacing-scale-24: 24px;
+  --spacing-scale-25: 25px;
+  --spacing-scale-26: 26px;
+  --spacing-scale-30: 30px;
+  --spacing-scale-50: 50px;
+}

@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+
+/* Figma 추출 토큰 (node 146:10144) */
+@import './tokens/colors.tokens.css';
+@import './tokens/spacing.tokens.css';
+@import './tokens/radius.tokens.css';
+@import './tokens/typography.tokens.css';
+@import './tokens/control.tokens.css';
+@import './tokens/modal.tokens.css';
+
+/* 4청크 중립 기본 토큰 — App/Button이 아직 참조 중. Figma 토큰으로 이전 후 제거 예정 */
+@import './tokens/design-tokens.css';
+
+/* 마크다운은 클래스 스캔에서 제외한다.
+ * CLAUDE.md와 tokens/README.md는 금지 대상을 "이렇게 쓰지 말라"는 예시로 담고 있어서,
+ * 스캔에 포함하면 그 금지 대상들이 실제 유틸리티로 컴파일된다. */
+@source not "../**/*.md";

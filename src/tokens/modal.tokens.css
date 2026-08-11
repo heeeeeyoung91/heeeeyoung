@@ -1,0 +1,31 @@
+/* 모달 치수 — 파생 토큰
+ * 출처: NHN 실습 디자인시스템 (Copy)(Copy)(Copy) / node 326:1638 "modal"
+ *
+ * ⚠️ 아래 값들은 Figma **변수로 정의되어 있지 않다.** 프레임의 실제 치수에서 유래했으며
+ * Spacing 컬렉션의 scale/* 에 없는 값들이다(40, 45, 46, 90, 98, 133, 700).
+ * scale-* 이 아니라 modal-* 이라는 별도 이름을 붙여 계보가 다르다는 것을 드러낸다.
+ *
+ * 그림자도 마찬가지다 — 이 디자인 시스템에는 shadow 변수 자체가 없다.
+ *
+ * Figma에 해당 변수가 생기면 이 파일을 지우고 scale 토큰으로 대체할 것.
+ */
+
+@theme {
+  /* 패널 */
+  --spacing-modal-panel: 700px;
+  --spacing-modal-inset: 40px;
+  --spacing-modal-header-top: 45px;
+
+  /* 스텝 인디케이터 */
+  --spacing-modal-steps: 133px;
+  --spacing-modal-steps-top: 32px;
+  --spacing-modal-step-col: 98px;
+  --spacing-modal-step-line: 90px;
+  --spacing-modal-badge: 46px;
+
+  /* 결제수단 추가 영역 */
+  --spacing-modal-card-y: 33px;
+
+  /* Figma: drop-shadow 0px 10px 15px rgba(0,0,0,0.25) */
+  --shadow-modal: 0 10px 15px rgb(0 0 0 / 0.25);
+}
